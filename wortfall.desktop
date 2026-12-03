@@ -1,6 +1,5 @@
 [Desktop Entry]
 Type=Application
 Name=Wortfall
-Exec=python3 wortfall.py --urdu-script
-Path=/home/kibria/Downloads/wortfall/wortfall-11/wortfall
-Terminal=true
+Exec=/usr/bin/xfce4-terminal --title=Wortfall -e /home/kibria/wortfall-launch.sh
+Terminal=false
